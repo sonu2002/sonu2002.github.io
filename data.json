@@ -1,16 +1,16 @@
 {
   "github": {
     "repos": 26,
-    "contributions": 600,
+    "contributions": 605,
     "longest_streak": 91,
-    "active_days": 219
+    "active_days": 222
   },
   "leetcode": {
-    "solved": 1192,
-    "easy": 311,
-    "medium": 654,
-    "hard": 227,
-    "ranking": 19966
+    "solved": 1201,
+    "easy": 313,
+    "medium": 659,
+    "hard": 229,
+    "ranking": 19687
   },
-  "updated": "2026-11-21"
+  "updated": "2026-12-02"
 }
